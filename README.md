@@ -1,6 +1,8 @@
 Discover and read a Bluetooth LE Sensor using a Raspberry Pi and provide it's data as Web Service
 =================================================================================================
 
+[![AI-assisted PRs welcome](https://img.shields.io/badge/AI--assisted_PRs-welcome-brightgreen)](AI_POLICY.md)
+
 I will show you step by step how to discover a Bluetooth 4.0 (Low Energy) Sensor using a Raspberry Pi and a Bluetooth 4.0 Dongle and how to provide the discovered data as simple [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) web service. For this Example I'm using a FreeTec PX-1737-919 Bluetooth 4.0 Temperature Sensor (for iPhone/iPad) a Raspberry Pi Model B and a no-name CSR Blutooth 4.0 Dongle (inside lies a CSR8510 Bluetooth USB host). Not all Bluetooth dongles are Linux-friendly. A resource listing well-behaving ones can be found at the [Embedded Linux Wiki](http://elinux.org/RPi_USB_Bluetooth_adapters). You need a Bluetooth 4.0 one. :wink: Don't plug the Dongle in! We need to install the Bluetooth protocol stack first.
 
 First you have to install the Linux Bluetooth protocol stack, [BlueZ](http://www.bluez.org/) plus some USB development packages.
